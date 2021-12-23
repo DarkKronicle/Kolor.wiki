@@ -12,6 +12,8 @@ Coordinates in this list will start from the top left corner as (0,0). Bottom ri
 
 The first 8 y values are all red by default. This is hit color. To change all entities hit color you can recolor all of this to the same color that you want hit colors to be. 
 
+### Hits
+
 Each pixel represents a different hit color.
 
 |   X |   Y | Entity           |
@@ -91,6 +93,14 @@ Each pixel represents a different hit color.
 |   8 |   4 | Zombie Horse     |
 |   9 |   4 | Zombie Villager  |
 |  10 |   4 | Zombified Piglin |
+
+### Other
+
+The default pixel where every entity references is (0, 15). Changing this changes the color of many different entities.
+
+Creeper flashing is from (7-15, 14)
+
+TNT Flash is (0, 13) when not on flash, and (15, 13) when flash.
 
 ## Troubleshooting
 
